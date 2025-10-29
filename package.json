@@ -1,5 +1,5 @@
 {
-  "name": "brave-search-mcp",
+  "name": "@iflow-mcp/brave-search-mcp",
   "type": "module",
   "version": "0.8.0",
   "description": "MCP Server that uses Brave Search API to search for images, general web search, video, news and points of interest.",
